@@ -1,4 +1,4 @@
-# Funcionalidades
+# 🚀 Funcionalidades
 * Programación de pedidos por horario específico mediante el chat
 * Procesamiento backend e impacto en base de datos para pedidos web
 * Predicción inteligente de tiempos de demora según carga de cocina
@@ -12,7 +12,7 @@
 * Edición de perfiles y datos de clientes en el sistema
 * Visualización detallada de pedidos mediante tarjetas interactivas
 
-# Historias de Usuario
+# ✨ Historias de Usuario
 12 UH - Relacionado a "Programación de pedidos" El cliente le indica al chatbot una hora específica para su pedido. El sistema agenda y coordina la orden con anticipación en lugar de procesarla para el momento actual.
 
 13 UH - Relacionado a "Backend para pedidos web" El cliente realiza un pedido desde la web. El sistema impacta directamente en el backend y la base de datos para que la orden se refleje correctamente en el Dashboard del local.
