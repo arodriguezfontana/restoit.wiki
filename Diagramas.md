@@ -17,8 +17,8 @@
 
 **Herramientas (tools del agente):** son las funciones que Gemini puede pedir que se ejecuten:
 
-**calcular_y_preparar_pedido:** calcula los precios y el total con los valores de la base y valida el horario programado. Con eso arma el resumen que se le muestra al cliente.
-**confirmar_y_guardar_pedido:** cuando el cliente confirma el resumen, registra el pedido en la base con estado "Pendiente".
+* calcular_y_preparar_pedido: calcula los precios y el total con los valores de la base y valida el horario programado. Con eso arma el resumen que se le muestra al cliente.
+* confirmar_y_guardar_pedido: cuando el cliente confirma el resumen, registra el pedido en la base con estado "Pendiente".
 obtener_menu_actual: lee los productos activos con su precio y categoría.
 
 **OrderNotificationService:** avisa al cliente por Telegram cuando el local cambia el estado de su pedido: aceptado (con la demora estimada o el horario programado), rechazado, en camino o listo para retirar.
