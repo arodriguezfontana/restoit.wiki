@@ -1,7 +1,7 @@
 # Diagrama de Arquitectura
 <img width="1792" height="926" alt="Diagrama-Arquitectura" src="https://github.com/user-attachments/assets/277af3df-bf96-40be-8b0f-a95c99484792" />
 
-## Componentes del diagrama
+### Componentes del diagrama
 
 **App de Telegram (cliente):** es la interfaz del cliente del restaurante. Ahí pide el menú, elige los productos, da sus datos de entrega y confirma el pedido. También recibe las respuestas del bot y los avisos de estado del pedido. Es de terceros.
 
