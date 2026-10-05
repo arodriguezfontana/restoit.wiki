@@ -1,4 +1,4 @@
-# Funcionalidades
+# 🚀 Funcionalidades
 * Inicializar entorno técnico y base de datos
 * Cargar catálogo inicial de productos
 * Atención y chat general con el asistente virtual
@@ -11,7 +11,7 @@
 * Monitor de comandas con control de tiempos de espera
 * Envío de notificaciones automáticas de estado al cliente
 
-# Historias de Usuario
+# ✨ Historias de Usuario
 1 UH - Relacionado a "Configuración del entorno técnico"
 El desarrollador configura y levanta el repositorio, la estructura de carpetas y los contenedores Docker.
 El sistema queda listo, reproducible y conectado a la base de datos para comenzar a desarrollar.
