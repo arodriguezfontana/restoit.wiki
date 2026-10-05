@@ -1,5 +1,5 @@
 # Diagrama de Arquitectura
-<img width="1792" height="926" alt="Diagrama-Arquitectura" src="https://github.com/user-attachments/assets/277af3df-bf96-40be-8b0f-a95c99484792" />
+<img width="1792" height="700" alt="Diagrama-Arquitectura" src="https://github.com/user-attachments/assets/277af3df-bf96-40be-8b0f-a95c99484792" />
 
 **Componentes del diagrama**
 
