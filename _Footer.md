@@ -1,1 +1,1 @@
-https://trello.com/b/PkdE2JgS/ttip-poc
+Segui el trabajo del proyecto en nuestro Trello: https://trello.com/b/PkdE2JgS/ttip-poc
