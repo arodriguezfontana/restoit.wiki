@@ -1,1 +1,1 @@
-¡Te damos la bienvenida a la Wiki de RestoIT!
+Te damos la bienvenida a la Wiki de RestoIT!
