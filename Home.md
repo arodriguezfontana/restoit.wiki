@@ -1,1 +1,1 @@
-Welcome to the tip wiki!
+¡Te damos la bienvenida a la Wiki de RestoIT!
