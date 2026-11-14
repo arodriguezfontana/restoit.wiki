@@ -1,15 +1,15 @@
-### 🚀 Funcionalidades
+# 🚀 Funcionalidades
 
-Impresión automática de comandas en sectores de preparación al confirmar pedidos
-Buscador dinámico y filtrado en tiempo real de órdenes en el tablero de comandas
-Refactorización integral y optimización de calidad y mantenibilidad del código
-Historial y auditoría de viajes y rendición de entregas por repartidor
-Rediseño visual, limpieza de contrastes y optimización de tablas e interfaces
-Búsqueda reactiva y filtrado de catálogo por categorías y restricciones alimentarias
-Calificación y reseñas anónimas de repartidores post-entrega con métricas en el panel
-Análisis de costos, cálculo de gasto en insumos por receta y recomendaciones con IA
+* Impresión automática de comandas en sectores de preparación al confirmar pedidos
+* Buscador dinámico y filtrado en tiempo real de órdenes en el tablero de comandas
+* Refactorización integral y optimización de calidad y mantenibilidad del código
+* Historial y auditoría de viajes y rendición de entregas por repartidor
+* Rediseño visual, limpieza de contrastes y optimización de tablas e interfaces
+* Búsqueda reactiva y filtrado de catálogo por categorías y restricciones alimentarias
+* Calificación y reseñas anónimas de repartidores post-entrega con métricas en el panel
+* Análisis de costos, cálculo de gasto en insumos por receta y recomendaciones con IA
 
-### ✨ Historias de Usuario
+# ✨ Historias de Usuario
 
 51 UH - Relacionado a "Impresión de comandas" El empleado o encargado confirma un pedido en el sistema. El sistema envía automáticamente la impresión del ticket al sector correspondiente (cocina o mostrador) para iniciar la preparación de inmediato sin avisos manuales.
 
