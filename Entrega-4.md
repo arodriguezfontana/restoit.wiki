@@ -32,3 +32,7 @@
 67 UH - Relacionado a "Analítica predictiva y asistente Q&A" El administrador o dueño analiza el rendimiento y proyección del negocio. El sistema ofrece un panel integral con predicciones de demanda e insumos, estadísticas de recetas y un asistente en lenguaje natural para anticipar compras de mercadería y consultar métricas clave al instante.
 
 68 UH - Relacionado a "Cupones de descuento en canales digitales" El administrador crea campañas promocionales y el cliente realiza compras digitales. El sistema permite gestionar cupones con porcentaje configurable y aplicarlos tanto en la tienda web como en el chatbot, reflejando el descuento de forma automática y transparente en el total.
+
+69 UH - Relacionado a "Variantes de productos" El dueño o empleado gestiona las distintas presentaciones del catálogo. El sistema permite cargar múltiples variantes para un mismo plato con precios diferenciados, agilizando la administración de la carta sin necesidad de duplicar productos.
+
+70 UH - Relacionado a "Personalización visual de la carta" El dueño del local configura la estética de la tienda desde los ajustes de apariencia. El sistema permite seleccionar y personalizar el fondo de la página del menú para alinear la experiencia visual de los clientes con la identidad y los colores de la marca.
